@@ -4,17 +4,17 @@
     "url": "https://centerforopenneuroscience.org/",
     "icon": "https://icons.duckduckgo.com/ip3/centerforopenneuroscience.org.ico",
     "slug": "centerforopenneuroscience-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.78%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.77%",
     "uptimeYear": "99.73%",
-    "time": 459,
+    "time": 458,
     "timeDay": 430,
     "timeWeek": 266,
-    "timeMonth": 301,
-    "timeYear": 437,
+    "timeMonth": 291,
+    "timeYear": 436,
     "dailyMinutesDown": {
       "2025-12-17": 59,
       "2026-03-29": 40,
@@ -24,7 +24,8 @@
       "2026-04-12": 109,
       "2026-04-20": 63,
       "2026-09-09": 332,
-      "2026-11-04": 97
+      "2026-11-04": 97,
+      "2026-11-29": 2
     }
   },
   {
@@ -32,12 +33,12 @@
     "url": "https://hub.centerforopenneuroscience.org/",
     "icon": "https://icons.duckduckgo.com/ip3/hub.centerforopenneuroscience.org.ico",
     "slug": "hub-centerforopenneuroscience-org",
-    "status": "up",
-    "uptime": "10.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "36.85%",
-    "uptimeMonth": "10.81%",
-    "uptimeYear": "10.81%",
+    "status": "down",
+    "uptime": "13.05%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "45.64%",
+    "uptimeMonth": "13.05%",
+    "uptimeYear": "13.05%",
     "time": 228,
     "timeDay": 636,
     "timeWeek": 244,
@@ -65,7 +66,8 @@
       "2026-11-07": 1440,
       "2026-11-06": 1440,
       "2026-11-05": 1440,
-      "2026-11-04": 529
+      "2026-11-04": 529,
+      "2026-11-29": 2
     }
   },
   {
@@ -73,12 +75,12 @@
     "url": "https://hedgedoc.centerforopenneuroscience.org/",
     "icon": "https://icons.duckduckgo.com/ip3/hedgedoc.centerforopenneuroscience.org.ico",
     "slug": "hedgedoc-centerforopenneuroscience-org",
-    "status": "up",
-    "uptime": "10.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "36.85%",
-    "uptimeMonth": "10.81%",
-    "uptimeYear": "10.81%",
+    "status": "down",
+    "uptime": "13.05%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "45.64%",
+    "uptimeMonth": "13.05%",
+    "uptimeYear": "13.05%",
     "time": 255,
     "timeDay": 706,
     "timeWeek": 372,
@@ -106,7 +108,8 @@
       "2026-11-07": 1440,
       "2026-11-06": 1440,
       "2026-11-05": 1440,
-      "2026-11-04": 529
+      "2026-11-04": 529,
+      "2026-11-29": 2
     }
   },
   {
@@ -123,8 +126,8 @@
     "time": 758,
     "timeDay": 733,
     "timeWeek": 519,
-    "timeMonth": 600,
-    "timeYear": 741,
+    "timeMonth": 593,
+    "timeYear": 740,
     "dailyMinutesDown": {
       "2025-11-30": 56,
       "2025-12-03": 39,
@@ -157,16 +160,16 @@
     "url": "https://datasets.datalad.org/",
     "icon": "https://icons.duckduckgo.com/ip3/datasets.datalad.org.ico",
     "slug": "datasets-datalad-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.70%",
     "time": 280,
     "timeDay": 246,
     "timeWeek": 157,
-    "timeMonth": 198,
+    "timeMonth": 197,
     "timeYear": 242,
     "dailyMinutesDown": {
       "2025-12-17": 58,
@@ -176,7 +179,8 @@
       "2026-04-04": 236,
       "2026-04-12": 109,
       "2026-04-20": 63,
-      "2026-09-09": 614
+      "2026-09-09": 614,
+      "2026-11-29": 2
     }
   },
   {
@@ -184,17 +188,17 @@
     "url": "http://registry.datalad.org/",
     "icon": "https://icons.duckduckgo.com/ip3/registry.datalad.org.ico",
     "slug": "registry-datalad-org",
-    "status": "up",
+    "status": "down",
     "uptime": "98.94%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.36%",
-    "uptimeMonth": "94.62%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "96.00%",
+    "uptimeMonth": "94.61%",
     "uptimeYear": "99.09%",
-    "time": 1617,
+    "time": 1618,
     "timeDay": 1368,
-    "timeWeek": 10833,
-    "timeMonth": 6357,
-    "timeYear": 1989,
+    "timeWeek": 11899,
+    "timeMonth": 6483,
+    "timeYear": 1992,
     "dailyMinutesDown": {
       "2025-12-17": 58,
       "2025-12-30": 25,
@@ -216,7 +220,8 @@
       "2026-11-21": 765,
       "2026-11-20": 45,
       "2026-11-22": 237,
-      "2026-11-25": 166
+      "2026-11-25": 166,
+      "2026-11-29": 1
     }
   },
   {
@@ -224,16 +229,16 @@
     "url": "https://store.datalad.org/",
     "icon": "https://icons.duckduckgo.com/ip3/store.datalad.org.ico",
     "slug": "store-datalad-org",
-    "status": "up",
-    "uptime": "95.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "95.77%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.72%",
     "time": 255,
     "timeDay": 258,
     "timeWeek": 154,
-    "timeMonth": 184,
+    "timeMonth": 182,
     "timeYear": 222,
     "dailyMinutesDown": {
       "2025-12-17": 57,
@@ -243,7 +248,8 @@
       "2026-04-04": 234,
       "2026-04-12": 108,
       "2026-04-20": 61,
-      "2026-09-09": 605
+      "2026-09-09": 605,
+      "2026-11-29": 1
     }
   },
   {
@@ -260,7 +266,7 @@
     "time": 794,
     "timeDay": 773,
     "timeWeek": 6445,
-    "timeMonth": 3080,
+    "timeMonth": 3160,
     "timeYear": 822,
     "dailyMinutesDown": {}
   },
@@ -278,7 +284,7 @@
     "time": 256,
     "timeDay": 86,
     "timeWeek": 155,
-    "timeMonth": 199,
+    "timeMonth": 196,
     "timeYear": 256,
     "dailyMinutesDown": {
       "2026-01-14": 23,
@@ -292,17 +298,17 @@
     "url": "https://neuro.debian.net/",
     "icon": "https://icons.duckduckgo.com/ip3/neuro.debian.net.ico",
     "slug": "neuro-debian-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 340,
     "timeDay": 556,
     "timeWeek": 238,
-    "timeMonth": 280,
-    "timeYear": 294,
+    "timeMonth": 272,
+    "timeYear": 293,
     "dailyMinutesDown": {
       "2025-12-17": 57,
       "2026-03-29": 39,
@@ -310,7 +316,8 @@
       "2026-04-03": 323,
       "2026-04-04": 233,
       "2026-04-12": 107,
-      "2026-04-20": 60
+      "2026-04-20": 60,
+      "2026-11-29": 1
     }
   },
   {
@@ -318,17 +325,17 @@
     "url": "http://pymvpa.org/",
     "icon": "https://icons.duckduckgo.com/ip3/pymvpa.org.ico",
     "slug": "pymvpa-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 586,
     "timeDay": 415,
     "timeWeek": 311,
-    "timeMonth": 445,
-    "timeYear": 587,
+    "timeMonth": 447,
+    "timeYear": 586,
     "dailyMinutesDown": {
       "2025-12-17": 56,
       "2025-12-30": 24,
@@ -337,7 +344,8 @@
       "2026-04-03": 322,
       "2026-04-04": 231,
       "2026-04-12": 107,
-      "2026-04-20": 59
+      "2026-04-20": 59,
+      "2026-11-29": 1
     }
   },
   {
@@ -345,16 +353,16 @@
     "url": "http://singularity-hub.org/api/",
     "icon": "https://icons.duckduckgo.com/ip3/singularity-hub.org.ico",
     "slug": "singularity-hub-org-archive-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.35%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.81%",
     "uptimeYear": "99.74%",
     "time": 475,
     "timeDay": 567,
-    "timeWeek": 329,
-    "timeMonth": 1229,
+    "timeWeek": 326,
+    "timeMonth": 1250,
     "timeYear": 495,
     "dailyMinutesDown": {
       "2025-12-17": 56,
@@ -365,7 +373,8 @@
       "2026-04-04": 173,
       "2026-04-12": 107,
       "2026-04-20": 59,
-      "2026-11-21": 522
+      "2026-11-21": 522,
+      "2026-11-29": 1
     }
   }
 ]
